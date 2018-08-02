@@ -14,6 +14,6 @@ Add a new line below that one, and type this in:
 
 That line tells the screen to never "blank" or darken.
 
-To save and exit from nano type ctrl+x on the keyboard, which will lead to the question to save the file (modified buffer) or not, to which you'll reply yes by typing a Y for "yes". Then press return to accept the existing file name, overwriting the old version.
+To save and exit from nano type **ctrl+x** on the keyboard, which will lead to the question to save the file (modified buffer) or not, to which you'll reply yes by typing a **Y** for "yes". Then press return to accept the existing file name, overwriting the old version.
 
 This file's parameters are read at system startup, so in order to invoke them, you must now restart the Pi Zero by typing: `sudo reboot`
