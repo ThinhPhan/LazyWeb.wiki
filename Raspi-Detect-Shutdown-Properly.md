@@ -54,4 +54,4 @@ systemctl enable powercheck
 And you should be all set.
 
 ## Credits
-- [](https://raspberrypi.stackexchange.com/a/42193/39762)
+- [A](https://raspberrypi.stackexchange.com/a/42193/39762)
