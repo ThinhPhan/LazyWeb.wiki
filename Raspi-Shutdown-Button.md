@@ -1,5 +1,6 @@
 # Raspi - How to Shutdown Properly
 
+Edit this file
 `/boot/config.txt`
 
 In short:
@@ -7,6 +8,9 @@ In short:
 
 Full Options:
 `dtoverlay=gpio-shutdown,gpio_pin=3,active_low=1,gpio_pull=up`
+
+## Related Topics:
+- [Raspi - Power Off](https://github.com/ThinhPhan/LazyWeb/wiki/Raspi-Power-Off)
 
 ## References
 
