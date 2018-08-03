@@ -7,8 +7,9 @@ Yes! I so lazy to find information that I already read before so better save it 
 
 ## Raspberry Pi
 
-- [Raspi - Keep the Screen On](https://github.com/ThinhPhan/LazyWeb/wiki/Raspi---Keep-the-Screen-On)
+- [Raspi - Keep the Screen On](https://github.com/ThinhPhan/LazyWeb/wiki/Raspi-Keep-the-Screen-On)
 - [Raspi - Power](https://github.com/ThinhPhan/LazyWeb/wiki/Raspi-Power)
+- [Raspi - Detect Shutdown Properly](https://github.com/ThinhPhan/LazyWeb/wiki/Raspi-Detect-Shutdown-Properly)
 
 ## Linux
 
