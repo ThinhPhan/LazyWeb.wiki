@@ -39,6 +39,7 @@ check the i2c module is running by using the following command :
 
 ```bash
 lsmod | grep i2c_
+lsmod | grep rtc
 ```
 
 That will list all the modules starting with `i2c_`. If it lists “i2c_bcm2835” then the module is running correctly.
@@ -83,6 +84,10 @@ Run `sudo nano /lib/udev/hwclock-set` and **comment out** these three lines:
 # exit 0
 #fi
 ```
+
+Outputs the time
+`cat /proc/driver/rtc`
+
 #### 
 ## References
 
