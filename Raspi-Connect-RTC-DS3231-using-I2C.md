@@ -93,6 +93,21 @@ Run `sudo nano /lib/udev/hwclock-set` and **comment out** these three lines:
 Outputs the time
 `cat /proc/driver/rtc`
 
+## Sync Time from Pi to RTC
+
+```bash
+# Read from RTC
+sudo hwclock -r
+
+# Get time from the Internet
+date
+
+# Write the time to RTC
+sudo hwclock -w
+```
+
 #### 
 ## References
-
+- [How to install Real Time Clock (RTC) on Raspbian?](https://raspberrypi.stackexchange.com/a/38304/39762)
+- [Adding a DS3231 Real Time Clock To The Raspberry Pi](https://www.raspberrypi-spy.co.uk/2015/05/adding-a-ds3231-real-time-clock-to-the-raspberry-pi/)
+- [Adding a Real Time Clock to Raspberry Pi](https://learn.adafruit.com/adding-a-real-time-clock-to-raspberry-pi?view=all)
