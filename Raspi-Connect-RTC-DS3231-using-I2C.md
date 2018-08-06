@@ -29,6 +29,7 @@ sudo nano /boot/config.txt
 
 # Add this line to support ds3231/ds1307/pcf8523
 # at the end of file
+dtparam=i2c_arm=on
 dtoverlay=i2c-rtc,ds3231
 
 sudo reboot
@@ -73,6 +74,10 @@ Output: DS3231 is at address `0x68`
 sudo apt-get -y remove fake-hwclock
 sudo update-rc.d -f fake-hwclock remove
 sudo systemctl disable fake-hwclock
+```
+Disable `systemd-timesyncd`:
+```bash
+timedatectl set-ntp false
 ```
 
 Start `Real Clock`:
