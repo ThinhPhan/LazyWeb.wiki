@@ -111,3 +111,4 @@ sudo hwclock -w
 - [How to install Real Time Clock (RTC) on Raspbian?](https://raspberrypi.stackexchange.com/a/38304/39762)
 - [Adding a DS3231 Real Time Clock To The Raspberry Pi](https://www.raspberrypi-spy.co.uk/2015/05/adding-a-ds3231-real-time-clock-to-the-raspberry-pi/)
 - [Adding a Real Time Clock to Raspberry Pi](https://learn.adafruit.com/adding-a-real-time-clock-to-raspberry-pi?view=all)
+- [Raspberry Pi: Adding a Real-Time Clock on Raspbian Jessie](https://kd8twg.net/2015/10/29/adding-a-real-time-clock-on-raspbian-jessie/)
